@@ -40,10 +40,10 @@ release: ## release a specific version
 pack: build ## create a .vsix package
 	npm run pack
 
-publish: build ## publish the package to vscode marketplace
+publish: build ## publish the package to the VS Code Marketplace and Open VSX
 	npm run publish
 
-publish-pre: build ## publish the package to vscode marketplace as a pre-release
+publish-pre: build ## publish the package to the VS Code Marketplace and Open VSX as a pre-release
 	npm run publish:pre-release
 
 clean: ## remove build artifacts
