@@ -49,14 +49,15 @@
     "test:watch": "vitest",
     "release": "node scripts/release.js",
     "pack": "vsce package",
-    "publish": "vsce package && vsce publish",
-    "publish:pre-release": "vsce package --pre-release && vsce publish --pre-release"
+    "publish": "vsce package && vsce publish --packagePath *.vsix && ovsx publish *.vsix",
+    "publish:pre-release": "vsce package --pre-release && vsce publish --pre-release --packagePath *.vsix && ovsx publish --pre-release *.vsix"
   },
   "devDependencies": {
     "@types/node": "^20.0.0",
     "@types/vscode": "1.79.0",
     "@vscode/vsce": "^3.9.2",
     "esbuild": "^0.28.2",
+    "ovsx": "^1.2.0",
     "typescript": "^5.6.0",
     "vitest": "^4.1.11"
   },

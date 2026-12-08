@@ -13,9 +13,11 @@ npm test                       # run the unit test suite (vitest)
 npm run test:watch             # vitest in watch mode
 npm run vscode:prepublish      # runs compile (fires automatically before packaging/publishing)
 npm run pack                   # build the .vsix package (vsce package)
-npm run publish                # package and publish to the Marketplace
-npm run publish:pre-release    # publish as a pre-release
+npm run publish                # package once and publish it to the VS Code Marketplace and Open VSX
+npm run publish:pre-release    # same as above, marked as a pre-release
 ```
+
+Publishing requires a `VSCE_PAT` environment variable (VS Code Marketplace token) and an `OVSX_PAT` environment variable (Open VSX token) — both `vsce` and `ovsx` read their token from the environment automatically, so no token is passed on the command line.
 
 Press `F5` in VS Code to open an Extension Development Host and try out the snippets live (`.vscode/launch.json` already runs `vscode:prepublish` as a `preLaunchTask`).
 

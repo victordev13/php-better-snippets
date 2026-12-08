@@ -119,7 +119,7 @@ function main() {
     console.log(`  git push && git push origin v${newVersion}`);
   }
   console.log('  npm run pack       # build the .vsix locally');
-  console.log('  npm run publish    # publish to the Marketplace');
+  console.log('  npm run publish    # publish to the VS Code Marketplace and Open VSX');
 }
 
 main();
